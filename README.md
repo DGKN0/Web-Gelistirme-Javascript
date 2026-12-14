@@ -39,7 +39,3 @@ React, Vite, JavaScript, HTML ve CSS.
 ## Ekran görüntüsü
 
 ![AutoCare uygulaması](screenshots/autocare.png)
-
-## Teslim
-
-GitHub deposu herkese açık olmalı ve Netlify yayın bağlantısı teslim formunda paylaşılmalıdır.
